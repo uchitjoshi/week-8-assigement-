@@ -1,0 +1,33 @@
+
+/* Uchit Joshi */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #252525;
+  background: #f7f4f4;
+  line-height: 1.6;
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #d18a9a;
+  outline-offset: 2px;
+}
+
+a {
+  text-decoration: none;
+}
